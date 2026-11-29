@@ -279,6 +279,10 @@ h3,
     margin: 0 0 20px;
 }
 
+.featured-body .project-links {
+    margin-bottom: 20px;
+}
+
 .about {
     padding-top: 80px;
     padding-bottom: 60px;

@@ -441,6 +441,10 @@ h3,
     margin: 0 0 20px;
 }
 
+.contact-card + .contact-card {
+    margin-top: 20px;
+}
+
 @media (max-width: 760px) {
     .container {
         padding-left: 20px;
